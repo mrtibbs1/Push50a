@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.push50.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.push50.app"
